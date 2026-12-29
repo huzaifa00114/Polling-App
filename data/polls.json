@@ -1,0 +1,58 @@
+[
+  {
+    "id": "demo-course",
+    "question": "Which course did you find most useful this semester?",
+    "createdAt": "2026-12-14T09:00:00Z",
+    "options": [
+      {
+        "id": 0,
+        "text": "Web Frameworks",
+        "votes": 14
+      },
+      {
+        "id": 1,
+        "text": "Analysis of Algorithms",
+        "votes": 9
+      },
+      {
+        "id": 2,
+        "text": "Database Systems",
+        "votes": 11
+      },
+      {
+        "id": 3,
+        "text": "Operating Systems",
+        "votes": 6
+      }
+    ],
+    "voters": []
+  },
+  {
+    "id": "demo-exams",
+    "question": "What is the best way to prepare for exams?",
+    "createdAt": "2026-12-14T09:30:00Z",
+    "options": [
+      {
+        "id": 0,
+        "text": "Solving past papers",
+        "votes": 17
+      },
+      {
+        "id": 1,
+        "text": "Group study",
+        "votes": 8
+      },
+      {
+        "id": 2,
+        "text": "Watching video lectures",
+        "votes": 5
+      },
+      {
+        "id": 3,
+        "text": "Reading class notes",
+        "votes": 7
+      }
+    ],
+    "voters": []
+  }
+]
